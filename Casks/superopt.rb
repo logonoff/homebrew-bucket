@@ -1,6 +1,6 @@
 cask "superopt" do
-  version "27.2.2"
-  sha256 "cf29017af39f677442f99f9efd5cca83cb1f0a531fd03759adc833eb26cc2121"
+  version "27.3.0"
+  sha256 "42092b970bd16f9b33c2ce2a0dc368c2deb1ffc9b87329d24de97ca556142824"
 
   url "https://github.com/logonoff/superopt/releases/download/#{version}/SuperOpt.zip"
   name "SuperOpt"
@@ -24,7 +24,7 @@ cask "superopt" do
 
   caveats <<~EOS
     SuperOpt requires two permissions:
-      Device Control and Data Access
+      System & App Protection Override
       Input Monitoring
     The first time you open SuperOpt, turn both on in System Settings > Privacy & Security.
 
